@@ -21,13 +21,13 @@ I learn by building: I prefer small, well-documented projects that solve a concr
 
 ## Featured Project
 
-### [🏴‍☠️ Bopping — OSINT & Network Intelligence Panel](https://github.com/KodioSec/bopping)
+### [🏴‍☠️ Bopping — OSINT & Network Intelligence Panel](https://github.com/LotusSec/bopping)
 
 A command-line OSINT and network intelligence panel in Python: username search across 40+ platforms, email, phone, IP and WHOIS lookups, website fingerprinting and a concurrent port scanner.
 
-<a href="https://github.com/KodioSec/bopping"><img src="https://img.shields.io/github/stars/KodioSec/bopping?style=for-the-badge&color=0d1117&labelColor=16213e" alt="Stars"/></a>
-<a href="https://github.com/KodioSec/bopping"><img src="https://img.shields.io/github/languages/top/KodioSec/bopping?style=for-the-badge&color=0d1117&labelColor=16213e" alt="Top language"/></a>
-<a href="https://github.com/KodioSec/bopping/commits"><img src="https://img.shields.io/github/last-commit/KodioSec/bopping?style=for-the-badge&color=0d1117&labelColor=16213e" alt="Last commit"/></a>
+<a href="https://github.com/LotusSec/bopping"><img src="https://img.shields.io/github/stars/LotusSec/bopping?style=for-the-badge&color=0d1117&labelColor=16213e" alt="Stars"/></a>
+<a href="https://github.com/LotusSec/bopping"><img src="https://img.shields.io/github/languages/top/LotusSec/bopping?style=for-the-badge&color=0d1117&labelColor=16213e" alt="Top language"/></a>
+<a href="https://github.com/LotusSec/bopping/commits"><img src="https://img.shields.io/github/last-commit/LotusSec/bopping?style=for-the-badge&color=0d1117&labelColor=16213e" alt="Last commit"/></a>
 
 ## Stack
 
@@ -35,7 +35,7 @@ Python · Linux · Git · GitHub · HTML · CSS · VS Code
 
 ## GitHub Stats
 
-<img height="165" src="https://streak-stats.demolab.com/?user=KodioSec&theme=dark&hide_border=true&background=0d1117&ring=8892B0&fire=8892B0&currStreakLabel=8892B0" />
+<img height="165" src="https://streak-stats.demolab.com/?user=LotusSec&theme=dark&hide_border=true&background=0d1117&ring=8892B0&fire=8892B0&currStreakLabel=8892B0" />
 
 ## Contact
 
