@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:16213e&height=200&section=header&text=Custódio&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Digital%20Investigator%20%7C%20OSINT%20%7C%20Python&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:16213e&height=200&section=header&text=LotusSec&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Digital%20Investigator%20%7C%20OSINT%20%7C%20Python&descAlignY=58&descSize=18" width="100%"/>
 
 </div>
 
